@@ -1,0 +1,47 @@
+[
+  {
+    "id": "kacang-hijau-klasik",
+    "name": "Kacang Hijau Klasik",
+    "category": "Klasik",
+    "price": 35000,
+    "stock": 12,
+    "featured": true,
+    "description": "Isian kacang hijau halus, manisnya pas dan tidak eneg. Varian legendaris sejak 2020."
+  },
+  {
+    "id": "basah-original",
+    "name": "Basah Original",
+    "category": "Klasik",
+    "price": 36000,
+    "stock": 4,
+    "featured": false,
+    "description": "Varian basah klasik dengan kulit tipis dan isian padat merata."
+  },
+  {
+    "id": "crispy-ubi-susu",
+    "name": "Crispy Ubi Susu",
+    "category": "Crispy",
+    "price": 38000,
+    "stock": 0,
+    "featured": false,
+    "description": "Kulit crispy berlapis dengan isian ubi ungu asli dan susu kental manis gurih."
+  },
+  {
+    "id": "kukus-cokelat-melt",
+    "name": "Kukus Cokelat Melt",
+    "category": "Kukus",
+    "price": 40000,
+    "stock": 8,
+    "featured": true,
+    "description": "Cokelat lumer di dalam bakpia kukus yang lembut, nikmat disantap hangat saat santai."
+  },
+  {
+    "id": "pandan-wangi",
+    "name": "Pandan Wangi",
+    "category": "Pandan",
+    "price": 42000,
+    "stock": 20,
+    "featured": false,
+    "description": "Aroma daun pandan asli dengan isian kacang hijau lembut yang menyegarkan selera."
+  }
+]
