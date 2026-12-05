@@ -775,3 +775,38 @@ button[type="submit"]:focus-visible {
   border-color: #b91c1c;
   box-shadow: 0 0 0 3px rgb(185 28 28 / 15%);
 }
+
+/* ===== P14: Bootstrap dan custom CSS ===== */
+
+/* Menjaga identitas warna brand (contoh dari modul) */
+.btn-primary {
+  --bs-btn-bg: var(--color-primary);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-bg: var(--color-primary-strong);
+  --bs-btn-hover-border-color: var(--color-primary-strong);
+}
+
+.product-card {
+  border-color: var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+/* Solusi konflik: aturan global h3 dan button proyek vs accordion Bootstrap */
+.accordion {
+  --bs-accordion-active-bg: var(--color-primary-light);
+  --bs-accordion-active-color: var(--color-primary-strong);
+}
+
+.accordion-header {
+  margin-top: 0;
+}
+
+.accordion-button {
+  margin: 0;
+  box-shadow: none;
+}
+
+.accordion-button:hover {
+  background-color: var(--color-primary-light);
+  box-shadow: none;
+}
