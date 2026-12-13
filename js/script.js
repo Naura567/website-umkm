@@ -1,3 +1,10 @@
+const promo = document.querySelector("#promoButton") || document.querySelector("#promo");
+if (promo) {
+  promo.addEventListener("click", () => {
+    promo.textContent = "Diskon 10% untuk pembelian 2 box atau lebih hari ini!";
+  });
+}
+
 const form = document.querySelector("#form-kontak");
 const preview = document.querySelector("#preview-form");
 

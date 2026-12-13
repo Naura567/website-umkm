@@ -1,10 +1,3 @@
-const promo = document.querySelector("#promoButton") || document.querySelector("#promo");
-if (promo) {
-  promo.addEventListener("click", () => {
-    promo.textContent = "Diskon 10% untuk pembelian 2 box atau lebih hari ini!";
-  });
-}
-
 const headings = [...document.querySelectorAll("h1, h2, h3")];
 
 console.log("Daftar heading pada halaman Bakpia.id:");
@@ -85,7 +78,7 @@ function tampilkanPreview() {
 }
 
 // Langkah 7: localStorage dan JSON serialization
-const STORAGE_KEY = "kopi-nusa-preferensi-kontak";
+const STORAGE_KEY = "bakpia-preferensi-kontak";
 
 function simpanPreferensi() {
   const data = new FormData(form);
